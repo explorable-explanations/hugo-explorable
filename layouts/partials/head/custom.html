@@ -7,3 +7,18 @@
 {{- if and (eq .Kind "page") (not .Date.IsZero) -}}
   {{ partial "schema-article.html" . }}
 {{- end -}}
+{{ if and hugo.IsProduction (eq (urls.Parse site.BaseURL).Hostname "explorable-explanations.com") (.HasShortcode "external-link-card") }}
+<script>
+document.addEventListener('click', function (event) {
+    const link = event.target.closest('a[data-work-id]');
+    if (!link || !window.dataLayer || location.hostname !== 'explorable-explanations.com') return;
+
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('event', 'work_open', {
+        send_to: 'G-G0P9YQ2R8T',
+        work_id: link.dataset.workId,
+        link_url: link.href
+    });
+});
+</script>
+{{ end }}

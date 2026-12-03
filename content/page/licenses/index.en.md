@@ -34,7 +34,7 @@ The commentary written by Yuichi Yazaki (learning objectives, walkthroughs, back
 | Learning Network Visualization | Elijah Meeks | Follows the terms on the author's personal site (no explicit license stated) | [elijahmeeks.com/networkviz](http://elijahmeeks.com/networkviz/) |
 | MNIST MLP Inference Visualization | DFin | Apache License 2.0 | [github.com/DFin/Neural-Network-Visualisation](https://github.com/DFin/Neural-Network-Visualisation) |
 | Classification Methods Visualization | Yuichi Yazaki (original work created for this site) | CC BY-NC-SA 4.0 | - |
-| Map Projections with Face Photos | Yuichi Yazaki (original work created for this site; sample GeoJSON data provided by Alex Woodruff) | CC BY-NC-SA 4.0 | - |
+| Map Projections with Face Photos | Yuichi Yazaki (original work created for this site; sample GeoJSON data provided by Alex Woodruff) | CC BY-NC-SA 4.0 | [GitHub](https://github.com/n1n9-jp/projection-face-photo) |
 | Map Tile Browser | Yuichi Yazaki (original work created for this site) | CC BY-NC-SA 4.0 | - |
 
 ## A note on accuracy

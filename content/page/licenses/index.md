@@ -34,7 +34,7 @@ Explorable Explanationsで紹介・日本語化しているコンテンツの多
 | ネットワーク分析と表現の概要 | Elijah Meeks | 個人サイトの表記に従う(明示的なライセンス表記なし) | [elijahmeeks.com/networkviz](http://elijahmeeks.com/networkviz/) |
 | MNIST MLP 推論の可視化 | DFin | Apache License 2.0 | [github.com/DFin/Neural-Network-Visualisation](https://github.com/DFin/Neural-Network-Visualisation) |
 | 階級分類方法の可視化 | 矢崎裕一(本サイトのオリジナル制作) | CC BY-NC-SA 4.0 | - |
-| 顔の画像で学ぶ地図投影法 | 矢崎裕一(本サイトのオリジナル制作。サンプルのGeoJSONデータはAlex Woodruff氏提供) | CC BY-NC-SA 4.0 | - |
+| 顔の画像で学ぶ地図投影法 | 矢崎裕一(本サイトのオリジナル制作。サンプルのGeoJSONデータはAlex Woodruff氏提供) | CC BY-NC-SA 4.0 | [GitHub](https://github.com/n1n9-jp/projection-face-photo) |
 | 地図タイル・ブラウザー | 矢崎裕一(本サイトのオリジナル制作) | CC BY-NC-SA 4.0 | - |
 
 ## 記載内容について

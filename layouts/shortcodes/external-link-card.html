@@ -20,7 +20,8 @@
 {{- end -}}
 {{- end -}}
 <div class="external-link-card">
-  <a class="external-link-card__inner" href="{{ $url | safeURL }}" target="{{ $target }}" rel="{{ $rel }}">
+  <a class="external-link-card__inner" href="{{ $url | safeURL }}" target="{{ $target }}" rel="{{ $rel }}"
+     {{- with .Get "work_id" }} data-work-id="{{ . }}"{{ end }}>
     <div class="external-link-card__media{{ if not $image }} external-link-card__media--placeholder{{ end }}">
       {{- with $image -}}
       <img src="{{ . | safeURL }}" alt="{{ $title }}" loading="lazy" decoding="async" />

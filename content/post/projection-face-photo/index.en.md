@@ -13,10 +13,10 @@ Keep the image fixed and change the projection. Try the same face or world map i
 
 {{< external-link-card
     work_id="projection-face-photo"
-    url="https://projection-face-photo.vercel.app/?lang=en"
+    url="https://projection-face-photo.explorable-explanations.com/?lang=en"
     title="Learning Map Projections with Face Photos"
     image="/p/projection-face-photo/images/cover.png"
-    site="projection-face-photo.vercel.app"
+    site="projection-face-photo.explorable-explanations.com"
     description="Compare distortion across map projections using face photos, webcam input, or GeoJSON."
 >}}
 {{< /external-link-card >}}

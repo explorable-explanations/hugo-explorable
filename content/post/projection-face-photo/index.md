@@ -13,10 +13,10 @@ image: "images/cover.png"
 
 {{< external-link-card
     work_id="projection-face-photo"
-    url="https://projection-face-photo.vercel.app/?lang=ja"
+    url="https://projection-face-photo.explorable-explanations.com/?lang=ja"
     title="顔の画像で学ぶ地図投影法"
     image="images/cover.png"
-    site="projection-face-photo.vercel.app"
+    site="projection-face-photo.explorable-explanations.com"
     description="顔写真・Webカメラ・GeoJSONを使って、複数の地図投影法の歪みを比較できるデモ。"
 >}}
 {{< /external-link-card >}}
